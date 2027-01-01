@@ -21,7 +21,7 @@ The database contains five entities:
 3. DEPARTMENT
 4. APPOINTMENT
 5. PRESCRIPTION
-![Hospital Management System ER Diagram](Hospital_ER_Diagram.png)
+![Hospital Management System ER Diagram](Hospital_ER_diagram.png)
 ## Entity Relationships
 
 - One patient can have multiple appointments.
